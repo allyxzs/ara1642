@@ -1,0 +1,21 @@
+{
+  "question": "Does light intensity change seedling growth?",
+  "hypothesis": "Seedlings under stronger light grow taller in 14 days.",
+  "independent": "light intensity (lux)",
+  "dependent": "height after 14 days (cm)",
+  "controlled": [
+    "water volume",
+    "soil type",
+    "temperature",
+    "seed batch"
+  ],
+  "levels": [
+    200,
+    600,
+    1200
+  ],
+  "replicates": 8,
+  "controlGroup": true,
+  "randomized": true,
+  "measurement": "ruler, same hour daily"
+}
